@@ -30,7 +30,7 @@ const menuItems = [
   },
   {
     name: 'Resume',
-    href: 'Resume.pdf',
+    href: 'Updated_Resume.pdf',
   },
 ]
 
